@@ -3,11 +3,11 @@
 A cinematic, interactive birthday experience built with React, Three.js and React Three Fiber.
 
 ## Personalization
-The experience intentionally uses imagined, generic childhood/growing-up scenes. Replace the photo placeholders in `public/photos/` when ready.
+Open the site with `#/admin` appended, select local photos and press View experience. Photos stay in this tab until reload. Never place private files under public/. Older commits can still contain previously published photos.
 
 ## Run
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
